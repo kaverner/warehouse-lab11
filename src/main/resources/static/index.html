@@ -1,0 +1,4 @@
+<!doctype html><html lang="uk"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>Гуртові склади</title><link rel="stylesheet" href="style.css"><script src="app.js" defer></script></head>
+<body><main><header><p>ТехноКомплект · Складський облік</p><h1>Каталог товарів</h1></header>
+<form id="product-form"><h2>Новий товар</h2><label>Артикул<input name="sku" required maxlength="30" pattern="[A-Za-z0-9_-]+"></label><label>Назва<input name="name" required maxlength="80"></label><label>Ціна, грн<input name="price" type="number" required min="0.01" max="999999.99" step="0.01"></label><button>Зберегти товар</button></form>
+<p id="status" role="status"></p><section id="catalog" aria-label="Каталог товарів"></section></main></body></html>

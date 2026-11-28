@@ -1,0 +1,7 @@
+/target/
+/database/
+*.mv.db
+*.trace.db
+*.class
+.idea/
+*.iml
